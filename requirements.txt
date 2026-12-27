@@ -1,0 +1,9 @@
+# Core environment: works for CPU development in PyCharm
+torch
+transformers>=4.44
+peft>=0.12
+sacrebleu>=2.4
+sentencepiece
+accelerate
+numpy
+# Optional CUDA-only quantization: install bitsandbytes separately on a supported CUDA/Linux environment.
